@@ -16,7 +16,8 @@ var META={
  Antigravity:{c:"#3E87EA",i:"antigravity.png"},
  Codex:{c:"#10A37F",i:"codex.svg"},
  Gemini:{c:"#7C6FE0",i:"gemini.png"},
- Muse:{c:"#1877F2",i:"muse.png"}
+ Muse:{c:"#1877F2",i:"muse.png"},
+ XiaoDou:{c:"#6AA3FC",i:"xiaodou.png"}
 };
 function hexA(h,a){var r=parseInt(h.slice(1,3),16),g=parseInt(h.slice(3,5),16),b=parseInt(h.slice(5,7),16);return "rgba("+r+","+g+","+b+","+a+")";}
 var HUES=[16,205,142,275,32,330,190,55,255,105,20,300,170];
@@ -24,7 +25,7 @@ var DATA=null, TMR=null;
 var S={q:"",range:"all",agents:{},hideIdle:false,exp:{}};
 function hue(n){var h=0;for(var i=0;i<n.length;i++){h=(h*31+n.charCodeAt(i))%100000;}return HUES[h%HUES.length];}
 function color(n){var m=META[n];if(m&&m.c)return m.c;return "hsl("+hue(n)+",88%,62%)";}
-var ICONV=6;
+var ICONV=7;
 function iconOf(n){var m=META[n];return (m&&m.i)?("/icons/"+m.i+"?v="+ICONV):null;}
 function isSvg(p){return p&&p.indexOf(".svg")>0;}
 function initial(n){return (n||"?").charAt(0).toUpperCase();}
